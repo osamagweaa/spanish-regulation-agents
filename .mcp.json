@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dalilek": {
+      "type": "http",
+      "url": "https://dalilek.net/mcp"
+    }
+  }
+}
