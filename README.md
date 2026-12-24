@@ -101,9 +101,9 @@ Corrections are welcome, with one rule: a pull request that changes a rule or a 
 
 Not in Catalonia? Keep the state sources (BOE, AEAT, Seguridad Social, SEPE) and swap the Catalan and Barcelona ones for your own comunidad autónoma and town hall. A pull request with a catalogue for another region is the most useful contribution.
 
-## From the maker of Dalilek
+## Related: Dalilek
 
-These playbooks come from the same work as [Dalilek (دليلك)](https://dalilek.net), an Arabic guide to living in Spain: residence and paperwork procedures step by step with official sources, a directory of mosques, halal restaurants and advice offices by city, law updates, and a free newsletter. If you know someone in Spain who reads Arabic more easily than Spanish, send them there.
+[Dalilek (دليلك)](https://dalilek.net) is an Arabic guide to living in Spain: residence and paperwork procedures step by step with official sources, a directory of mosques, halal restaurants and advice offices by city, law updates, and a free newsletter. If you know someone in Spain who reads Arabic more easily than Spanish, send them there.
 
 ## Licence
 

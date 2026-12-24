@@ -4,4 +4,19 @@ aids/WATCHLIST.md
 aids/CHANGELOG.md
 gestor/watch-log.md
 *.pdf
+
+# Secrets and local settings
 .env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+credentials.*
+.claude/settings.local.json
+
+# Anything personal you keep beside the playbooks
+private/
+personal/
+*.private.md
