@@ -1,0 +1,7 @@
+# Personal state. These hold one person's facts and verdicts. Never commit them.
+aids/PROFILE.md
+aids/WATCHLIST.md
+aids/CHANGELOG.md
+gestor/watch-log.md
+*.pdf
+.env
