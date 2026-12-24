@@ -1,8 +1,7 @@
 # Personal state. These hold one person's facts and verdicts. Never commit them.
-aids/PROFILE.md
-aids/WATCHLIST.md
-aids/CHANGELOG.md
-gestor/watch-log.md
+PROFILE.md
+WATCHLIST.md
+watch-log.md
 *.pdf
 
 # Secrets and local settings
@@ -20,3 +19,7 @@ credentials.*
 private/
 personal/
 *.private.md
+
+# Python
+__pycache__/
+*.pyc

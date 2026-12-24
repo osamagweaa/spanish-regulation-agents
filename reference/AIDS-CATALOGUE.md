@@ -1,6 +1,6 @@
 # Aids catalogue — rules verified 24 Dec 2026
 
-The rules of each aid, quoted from the linked official page on the date above. Written for a Barcelona resident. No personal data: who qualifies is worked out in the local WATCHLIST.md from the local PROFILE.md.
+The rules of each aid, quoted from the linked official page on the date above. Written for a Barcelona resident. No personal data: who qualifies is worked out by the Aids specialist from your local PROFILE.md.
 
 Every figure is dated. Re-read the source before relying on one, and state the year it applies to. "Unverified" means the official text was not read.
 
@@ -20,7 +20,7 @@ Every figure is dated. Re-read the source before relying on one, and state the y
 ### 3. Catalan IRPF deduction for renting the main home
 - Source (tax year 2025 manual): https://sede.agenciatributaria.gob.es/Sede/ca_es/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cataluna/alquiler-vivienda-habitual.html
 - Rules for 2025: 10% of rent paid, max €500 (individual return). One of: age 35 or under, unemployed 183 days or more in the year, disability 65% or more, widowed and 65 or over. Base general + ahorro minus personal minimum not above €30,000.
-- Unverified: whether the 2026 and 2027 tax years keep the same text. The Gestor agent owns the detail.
+- Unverified: whether the 2026 and 2027 tax years keep the same text. The Tax specialist owns the detail.
 
 ### 4. Unemployment subsidies (assistance level)
 - Source: https://www.sepe.es/HomeSepe/es/prestaciones-desempleo/subsidio-desempleo/subsidio-cotizaciones-insuficientes-he-trabajado-menos-de-un-anyo.html and https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo/subsidio-agotamiento-prestacion-contributiva
